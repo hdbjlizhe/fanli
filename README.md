@@ -13,7 +13,7 @@ autMan是【AI大脑】和【机器人】双轮驱动的可扩展自进化的个
 - [autMan论坛](https://bbs.autman.cn)
 - [autMan教程](https://bbs.autman.cn/d/3-autmanzong-he-tie)
 - [QQ群735467280](https://qm.qq.com/q/Ih4JhU9Puo)
-- autMan微信:加微autManFather发“拉我进群”
+- autMan微信:加微autManFather发“拉群”
 - [autManQQ频道](https://pd.qq.com/s/baga1c6ip)
 - [autMan TG群](https://t.me/+iV5g-_LoIM0yZDc1)
 - [autMan KOOK](https://kook.top/mS1zry)
